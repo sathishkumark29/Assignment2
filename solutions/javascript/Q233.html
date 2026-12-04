@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Q233 — Arunachala JavaScript</title><link rel="stylesheet" href="Q233.css"></head>
+<body><main class="wrap"><div class="eyebrow">Arunachala JavaScript Lab</div><h1>Q233</h1><p class="question">Create a countdown timer.</p>
+<div class="card controls"><input id='n' type='number' value='10'><button id='run'>Start</button><div id='output'></div></div><div class="card"><h2>Output</h2><pre id="output">Ready</pre></div></main>
+<script>const output=document.getElementById('output');let t=+n.value;run.onclick=()=>{clearInterval(window.x);x=setInterval(()=>{output.textContent=t;if(t--<=0)clearInterval(x)},1000)};</script></body></html>

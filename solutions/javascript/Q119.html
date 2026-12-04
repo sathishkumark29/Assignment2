@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Q119 — Arunachala JavaScript</title><link rel="stylesheet" href="Q119.css"></head>
+<body><main class="wrap"><div class="eyebrow">Arunachala JavaScript Lab</div><h1>Q119</h1><p class="question">Create a random password generator.</p>
+<div class="card controls"><button id='run'>Generate Password</button></div><div class="card"><h2>Output</h2><pre id="output">Ready</pre></div></main>
+<script>const output=document.getElementById('output');output.textContent=Array.from({length:12},()=>String.fromCharCode(33+Math.floor(Math.random()*94))).join('');</script></body></html>

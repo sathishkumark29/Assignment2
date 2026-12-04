@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Q155 — Arunachala JavaScript</title><link rel="stylesheet" href="Q155.css"></head>
+<body><main class="wrap"><div class="eyebrow">Arunachala JavaScript Lab</div><h1>Q155</h1><p class="question">Create a to-do list using DOM manipulation.</p>
+<div class="card controls"><input id='task' placeholder='Temple task'><button id='run'>Add</button><ul id='list'></ul></div><div class="card"><h2>Output</h2><pre id="output">Ready</pre></div></main>
+<script>const output=document.getElementById('output');run.onclick=()=>{if(task.value){let li=document.createElement('li');li.textContent=task.value;li.onclick=()=>li.remove();list.append(li);task.value=''}};</script></body></html>
